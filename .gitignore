@@ -17,6 +17,10 @@ apps/web/dist/
 node_modules/
 apps/web/.vite/
 
+# Internal working notes (kept local, not in the public repo)
+DEPLOY.md
+MILESTONE.md
+
 # Env / secrets
 .env
 

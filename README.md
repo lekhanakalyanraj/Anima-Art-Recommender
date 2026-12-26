@@ -86,7 +86,7 @@ flowchart LR
 | **Backend** | FastAPI, Uvicorn (lightweight serve: no torch/CLIP) |
 | **Frontend** | React, TypeScript, Vite, Canvas particle system, SVG |
 | **Data** | The Met, Cleveland Museum of Art, NASA Image Library, Indian art traditions |
-| **Deploy** | Render (API), Hostinger (static frontend) |
+| **Deploy** | Render (API) + any static host (frontend) |
 
 ---
 
@@ -128,9 +128,11 @@ data/processed/         the built index (FAISS + metadata + embeddings)
 
 ## 📦 Deployment
 
-The frontend is a static build; the backend is a lightweight FastAPI service.
-Full step-by-step in **[DEPLOY.md](DEPLOY.md)**, and a snapshot of project status
-in **[MILESTONE.md](MILESTONE.md)**.
+- **Frontend** — a static Vite build; deploys to any static host (Netlify,
+  Vercel, GitHub Pages, or shared hosting).
+- **Backend** — a lightweight FastAPI service that runs on a free tier (e.g.
+  Render). Because the mood vectors are precomputed, it needs no GPU and no model
+  weights at runtime — just FAISS + NumPy.
 
 ---
 
