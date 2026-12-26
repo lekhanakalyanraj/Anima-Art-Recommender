@@ -35,8 +35,8 @@ embedding space. Results are then re-ranked for **aesthetic quality** and
   touch-swipe, and screen-reader accessible.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2fe3afda-b468-455b-82d8-eb865eea1b06" width="49%" alt="Anima — mood wheel landing">
-  <img src="https://github.com/user-attachments/assets/79fde2fc-1036-4056-935c-f4a86f371176" width="49%" alt="Anima — gallery walk">
+  <img src="docs/landing.png" width="49%" alt="Anima — mood wheel landing">
+  <img src="docs/gallery.png" width="49%" alt="Anima — gallery walk">
 </p>
 
 ---
